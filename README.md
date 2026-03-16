@@ -1,0 +1,1 @@
+https://salarypredictas.streamlit.app/
